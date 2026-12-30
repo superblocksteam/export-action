@@ -1,6 +1,6 @@
 # export-action
 
-This repo contains the GitHub Action that can be used to pull Superblocks application component changes from a connected GitHub repo to Superblocks.
+This GitHub Action pulls application component changes from Prod AI into a connected GitHub repo.
 
 See the [Source Control documentation](https://docs.superblocks.com/development-lifecycle/source-control/) for more information.
 
@@ -46,7 +46,7 @@ You can also pin the action to a [specific release version](https://github.com/s
 
 ### EU region
 
-If your organization uses Superblocks EU, set the `domain` to `eu.superblocks.com` in the `Pull` step.
+If your organization uses Prod AI EU, set the `domain` to `eu.superblocks.com` in the `Pull` step.
 
 ```yaml
       ...
